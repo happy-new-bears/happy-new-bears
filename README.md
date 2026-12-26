@@ -34,6 +34,4 @@ I'm a PhD candidate in Computer Science at the University of Birmingham. I work 
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=happy-new-bears&label=PROFILE+VIEWS&style=flat-square&color=8b7fd6" alt="Profile views">
-  <br>
-  <sub>Yier &amp; Bubu (一二布布) belong to their original creator.</sub>
 </p>
