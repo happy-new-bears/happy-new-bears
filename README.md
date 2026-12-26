@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://happy-new-bears.github.io/"><img src="./assets/link-homepage.svg" height="32" alt="Homepage"></a>&nbsp;
   <a href="https://scholar.google.com/citations?user=UJRtTJ0AAAAJ"><img src="./assets/link-scholar.svg" height="32" alt="Google Scholar"></a>&nbsp;
-  <a href="https://huggingface.co/happy-new-bears"><img src="./assets/link-huggingface.svg" height="32" alt="Hugging Face"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/han-hu-93a528273/"><img src="./assets/link-linkedin.svg" height="32" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/happy-new-bears"><img src="./assets/link-huggingface.svg" height="32" alt="Hugging Face"></a>
 </p>
 
 I'm a PhD candidate in Computer Science at the University of Birmingham. I work on multimodal generation, long-form video understanding and self-supervised audio-visual learning.
